@@ -1,5 +1,8 @@
+# ENGLISH INTRODUCTION
 Not all trees come from logs (NO TREE) is a difficult module. It achieves the difficulty of obtaining resources in the early stage by adjusting the original Minecraft.Note: This module is still in the testing phase.Changes to the original mechanismZombies attack animals: Nowadays, zombies not only chase after players, but also attack animals in games, making animals even more precious;The logs and their wooden blocks become harder: all wooden blocks except for the workbench require an axe to break, and no objects will fall off after being broken;Wooden boards can only come from wooden sticks: the way of making wooden boards has been completely changed, and now only wooden sticks can be used to make wooden boards. And wooden sticks can be obtained by synthesizing tree seedlings or leaves;Dealing with weapons and food in the early stages: The module introduces new food and tools, weapons; Intended to make players happier through the early stagesNew minerals: The module introduces some new minerals.
 language:English
+————————————————————————————————————
+# 中文介绍
 不是所有地建树，都来自原木.(NO TREE) 是一款困难型模组。它通过对原先Minecraft的调整来实现前期获取资源的困难。
 
 注明：本模组仍处于测试阶段。
