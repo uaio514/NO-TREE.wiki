@@ -34,7 +34,7 @@
 
 ## 这个是工作台？
 用合成笔记与一块木板合成出工作台
-`A#A` `APA` `AAA` A为空气，P为木板，#为合成日记。这个配方是有序的
+`A#A` `APA` `AAA` A为空气，P为木板，#为合成笔记。这个配方是有序的
 ![Screenshot_20240818_013005](https://github.com/user-attachments/assets/9e24cf6d-9121-4503-b496-3ff9798ac773)
 
 `对于V013及其未来版本•`
