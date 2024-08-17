@@ -47,7 +47,7 @@
 ![copper_ore](https://github.com/user-attachments/assets/730a4244-e00a-4727-8322-9d36eb62f4e4)
 
 ***
-#中期
+# 中期
 ？页面正在施工中🚧！
 ![1723860284218](https://github.com/user-attachments/assets/861d7d0c-5a08-4eaf-b9a7-35e85d5b14f9)
 
